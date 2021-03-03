@@ -1,0 +1,1 @@
+Crie uma pasta onde estará os arquivos do site e clone este repositorio.

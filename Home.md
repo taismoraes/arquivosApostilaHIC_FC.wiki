@@ -1,1 +1,0 @@
-Crie uma pasta "images" e clone estes arquivos dentro dela.
